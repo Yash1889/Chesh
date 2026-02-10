@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Chess Game</h1>
+        <div class="game-info">
+            <div id="status" class="status">White to move</div>
+            <button id="newGameBtn" class="btn">New Game</button>
+        </div>
+        <div class="board-wrapper">
+            <div class="board-labels-left">
+                <div class="rank-label">8</div>
+                <div class="rank-label">7</div>
+                <div class="rank-label">6</div>
+                <div class="rank-label">5</div>
+                <div class="rank-label">4</div>
+                <div class="rank-label">3</div>
+                <div class="rank-label">2</div>
+                <div class="rank-label">1</div>
+            </div>
+            <div class="board-container">
+                <div id="board" class="chess-board"></div>
+                <div class="board-labels-bottom">
+                    <div class="file-label">a</div>
+                    <div class="file-label">b</div>
+                    <div class="file-label">c</div>
+                    <div class="file-label">d</div>
+                    <div class="file-label">e</div>
+                    <div class="file-label">f</div>
+                    <div class="file-label">g</div>
+                    <div class="file-label">h</div>
+                </div>
+            </div>
+        </div>
+        <div id="promotionModal" class="modal">
+            <div class="modal-content">
+                <h3>Choose promotion piece:</h3>
+                <div class="promotion-pieces">
+                    <button class="promo-btn" data-piece="q">♕ Queen</button>
+                    <button class="promo-btn" data-piece="r">♖ Rook</button>
+                    <button class="promo-btn" data-piece="b">♗ Bishop</button>
+                    <button class="promo-btn" data-piece="n">♘ Knight</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="chess.js"></script>
+</body>
+</html>
